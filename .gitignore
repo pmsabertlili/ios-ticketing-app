@@ -24,3 +24,5 @@ DerivedData
 
 # AppCode
 .idea/
+config.bat
+node_modules
