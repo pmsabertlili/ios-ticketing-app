@@ -24,3 +24,8 @@ DerivedData
 
 # AppCode
 .idea/
+
+# Pods
+Pods/
+config.bat
+node_modules
